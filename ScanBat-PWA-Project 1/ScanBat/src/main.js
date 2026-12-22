@@ -1,4 +1,5 @@
-import { BrowserMultiFormatReader, DecodeHintType, BarcodeFormat } from '@zxing/browser';
+import { BrowserMultiFormatReader } from '@zxing/browser';
+import { DecodeHintType, BarcodeFormat } from '@zxing/library';
 import { saveState, loadState } from './storage.js';
 import * as XLSX from 'xlsx';
 import './style.css';
